@@ -1,3 +1,5 @@
+# 忽略 Visual Studio 本地缓存目录
+.vs/
 CMakeLists.txt.user
 CMakeCache.txt
 CMakeFiles

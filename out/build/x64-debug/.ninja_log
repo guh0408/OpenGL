@@ -1,3 +1,4 @@
 # ninja log v7
-3	907	8178484918929227	CMakeFiles/openglStudy.dir/main.cpp.obj	c496d6d725c78d4
-908	1030	8178484927985922	openglStudy.exe	627897a78cd0debe
+3	497	8178521898264071	CMakeFiles/openglStudy.dir/main.cpp.obj	c496d6d725c78d4
+497	602	8178521903203941	openglStudy.exe	cb23f9363da22037
+7	697	8178519236600677	CMakeFiles/openglStudy.dir/glad.c.obj	9f38c00cb95d8d8
