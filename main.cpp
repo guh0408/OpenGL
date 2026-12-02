@@ -3,6 +3,13 @@
 #include<GLFW/glfw3.h>
 
 
+//窗口大小回调函数
+void frameBufferSizeCallBack(GLFWwindow* window, int width, int height) {
+	std::cout << "width: " << width << " height: " << height << std::endl;
+}
+
+
+
 int main() {
 
 	//初始化GLFW
@@ -18,6 +25,10 @@ int main() {
 
 	//设置绘制舞台
 	glfwMakeContextCurrent(window);
+
+
+	//监听窗体大小变化
+	glfwSetFramebufferSizeCallback(window, frameBufferSizeCallBack);
 
 
 	//窗体循环
