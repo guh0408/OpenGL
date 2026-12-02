@@ -17,6 +17,6 @@
     "\\thirdParty\\include",
     "\\thirdParty\\lib"
   ],
-  "SelectedNode": "\\.gitignore",
+  "SelectedNode": "\\CMakeLists.txt",
   "PreviewInSolutionExplorer": false
 }
