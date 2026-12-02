@@ -9,6 +9,11 @@ void frameBufferSizeCallBack(GLFWwindow* window, int width, int height) {
 }
 
 
+//键盘响应回调函数
+void keyCallBack(GLFWwindow* window, int key, int scancode, int action, int mods) {
+	std::cout << "key: " << key << " action: " << action << " mods: " << mods << std::endl;
+}
+
 
 int main() {
 
@@ -29,6 +34,8 @@ int main() {
 
 	//监听窗体大小变化
 	glfwSetFramebufferSizeCallback(window, frameBufferSizeCallBack);
+	//监听键盘按键
+	glfwSetKeyCallback(window, keyCallBack);
 
 
 	//窗体循环
