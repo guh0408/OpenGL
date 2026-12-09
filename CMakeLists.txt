@@ -3,7 +3,7 @@ cmake_minimum_required(VERSION 3.10)
 
 
 #工程名
-project(01_OpenGL_W)
+project(OpenGL)
 
 
 #C++版本
