@@ -6,6 +6,7 @@
 //窗口大小回调函数
 void frameBufferSizeCallBack(GLFWwindow* window, int width, int height) {
 	std::cout << "width: " << width << " height: " << height << std::endl;
+	glViewport(0,0,width,height);
 }
 
 
@@ -24,7 +25,7 @@ int main() {
 
 
 	//创建窗口对象
-	GLFWwindow* window = glfwCreateWindow(800, 600, "Hello, World! ", NULL, NULL);
+	GLFWwindow* window = glfwCreateWindow(800, 600, "OpenGL", NULL, NULL);
 
 
 	//设置绘制舞台
@@ -37,10 +38,36 @@ int main() {
 	glfwSetKeyCallback(window, keyCallBack);
 
 
+	//使用GLAD加载OpenGL函数
+	if (!gladLoadGLLoader((GLADloadproc)glfwGetProcAddress)) {
+		std::cout << "Failed to initialize GLAD" << std::endl;
+		return -1;
+	}else {
+		std::cout << "Initialize GLAD success!" << std::endl;
+	}
+
+
+	//设置视口（viewport）
+	glViewport(0,0,800,600);
+	//清理颜色
+	glClearColor(1.0f,0.6f,1.0f,1.0f);
+
+
 	//窗体循环
 	while (!glfwWindowShouldClose(window)) {
 		//接受并分发窗口消息
 		glfwPollEvents();
+
+
+		//清理画布
+		glClear(GL_COLOR_BUFFER_BIT);
+
+
+		//todo: 执行渲染操作
+
+
+		//切换双缓存
+		glfwSwapBuffers(window);
 	}
 
 
