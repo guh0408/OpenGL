@@ -9,6 +9,9 @@ project(OpenGL)
 #C++版本
 set(CMAKE_CXX_STANDARD 20)
 
+#向项目中加入全局预编译宏"DEBUG"
+add_definitions(-DDEBUG)
+
 
 #添加头文件搜索目录
 include_directories(
@@ -22,10 +25,12 @@ link_directories(
 )
 
 
+add_subdirectory(wrapper)
+
 
 #生成exe
-add_executable(openglStudy "main.cpp" "glad.c")
+add_executable(openglDemo "main.cpp" "glad.c")
 
 
 #链接
-target_link_libraries(openglStudy glfw3.lib)
+target_link_libraries(openglDemo glfw3.lib wrapper)

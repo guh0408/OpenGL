@@ -1,12 +1,14 @@
-#include<iostream>
-#include<GLAD/glad.h>
-#include<GLFW/glfw3.h>
+#include <iostream>
+#include <GLAD/glad.h>
+#include <GLFW/glfw3.h>
+#include <assert.h>
+#include "wrapper/CheckError.h"
 
 
 //窗口大小回调函数
 void frameBufferSizeCallBack(GLFWwindow* window, int width, int height) {
 	std::cout << "width: " << width << " height: " << height << std::endl;
-	glViewport(0,0,width,height);
+	GL_CALL(glViewport(0, 0, width, height));
 }
 
 
@@ -48,9 +50,9 @@ int main() {
 
 
 	//设置视口（viewport）
-	glViewport(0,0,800,600);
+	GL_CALL(glViewport(0, 0, 800, 600));
 	//清理颜色
-	glClearColor(1.0f,0.6f,1.0f,1.0f);
+	GL_CALL(glClearColor(1.0f, 0.6f, 1.0f, 1.0f));
 
 
 	//窗体循环
@@ -60,7 +62,8 @@ int main() {
 
 
 		//清理画布
-		glClear(GL_COLOR_BUFFER_BIT);
+		GL_CALL(glClear(GL_COLOR_BUFFER_BIT));
+
 
 
 		//todo: 执行渲染操作

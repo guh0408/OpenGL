@@ -1,0 +1,5 @@
+#将文件夹下的所有.cpp文件放在WRAPPER中
+file(GLOB_RECURSE WRAPPER ./ *.cpp)
+
+#将WARPPER中的cpp编译为wrapper库
+add_library(wrapper ${WRAPPER})
