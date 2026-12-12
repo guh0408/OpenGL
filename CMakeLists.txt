@@ -26,6 +26,7 @@ link_directories(
 
 
 add_subdirectory(wrapper)
+add_subdirectory(application)
 
 
 #生成exe
@@ -33,4 +34,4 @@ add_executable(openglDemo "main.cpp" "glad.c")
 
 
 #链接
-target_link_libraries(openglDemo glfw3.lib wrapper)
+target_link_libraries(openglDemo glfw3.lib wrapper app)

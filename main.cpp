@@ -3,7 +3,7 @@
 #include <GLFW/glfw3.h>
 #include <assert.h>
 #include "wrapper/CheckError.h"
-
+#include "application/Application.h"
 
 //窗口大小回调函数
 void frameBufferSizeCallBack(GLFWwindow* window, int width, int height) {
@@ -19,6 +19,7 @@ void keyCallBack(GLFWwindow* window, int key, int scancode, int action, int mods
 
 
 int main() {
+
 	//初始化GLFW
 	glfwInit();
 	glfwWindowHint(GLFW_CONTEXT_VERSION_MAJOR, 4);

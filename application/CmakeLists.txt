@@ -1,0 +1,5 @@
+#将文件夹下的所有.cpp文件放在APP中
+file(GLOB_RECURSE APP ./ *.cpp)
+
+#将APP中的cpp编译为app库
+add_library(app ${APP})
